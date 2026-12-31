@@ -243,8 +243,7 @@ export default class SystemMonitorExtension extends Extension {
         this._Style = new smStyleManager(this);
         this._MountsMonitor = new smMountsMonitor(this);
 
-        this._Background = color_from_string('#ffffff00');
-
+        this._Background = color_from_string('#00000000');
 
         this.menuTimeout = null;
         this._settingsConnection = null;
